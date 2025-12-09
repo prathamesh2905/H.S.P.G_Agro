@@ -1,0 +1,129 @@
+/* * {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.Navbar {
+    background-color: #F7F9F7;
+    height: 66px;
+    width: 923px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 0 40px;
+    margin-left: 20%;
+    
+}
+
+.Company-Name {
+    font-weight: bold;
+    font-size: x-large;
+}
+
+.subNavbar {
+    display: flex;
+    gap: 20px;
+    font-size: large;
+}
+.logo-section {
+  display: flex;
+  align-items: center;
+  font-weight: 700;
+  font-size: 20px;
+}
+
+.logo-icon {
+  margin-right: 10px;
+  font-size: 24px;
+} */
+/* Navbar.css */
+
+/* Main Navbar Container */
+.Navbar {
+  display: flex;
+  justify-content: space-between; /* Pushes Logo to left, Links to right */
+  align-items: center;
+  padding: 15px 5%; /* 5% side padding for responsiveness */
+  background-color: #ffffff;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05); /* Soft shadow */
+  position: sticky; /* Sticks to top when scrolling */
+  top: 0;
+  z-index: 1000; /* Ensures it stays on top of content */
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* --- Logo Section --- */
+.logo-section {
+  display: flex;
+  align-items: center;
+  gap: 10px; /* Space between leaf icon and text */
+  cursor: pointer;
+}
+
+.logo-icon {
+  font-size: 28px;
+}
+
+.Company-Name {
+  font-size: 22px;
+  font-weight: 700;
+  color: #111;
+  margin: 0; /* Removes default paragraph margin */
+  letter-spacing: -0.5px;
+}
+
+/* --- Navigation Links --- */
+.subNavbar {
+  display: flex;
+  align-items: center;
+  gap: 30px; /* Space between links */
+}
+
+/* Styling the React Router <Link> tags */
+.subNavbar a {
+  text-decoration: none; /* Removes underline */
+  color: #555; /* Dark gray text */
+  font-size: 16px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+/* Hover Effect: Turns Green */
+.subNavbar a:hover {
+  color: #2e7d32; /* Darker green for text on hover */
+}
+
+/* Optional: Make the Login link look like a Button */
+.subNavbar a:last-child {
+  background-color: #4cf23d; /* Agro Green */
+  color: #000;
+  padding: 8px 20px;
+  border-radius: 50px;
+  transition: background-color 0.3s ease;
+}
+
+.subNavbar a:last-child:hover {
+  background-color: #3bdb2c; /* Slightly darker green on hover */
+  color: #000;
+}
+
+/* Responsive: Adjust for mobile */
+@media (max-width: 768px) {
+  .Navbar {
+    padding: 15px 20px;
+  }
+
+  .Company-Name {
+    font-size: 18px;
+  }
+
+  .subNavbar {
+    gap: 15px;
+  }
+  
+  .subNavbar a {
+    font-size: 14px;
+  }
+}
